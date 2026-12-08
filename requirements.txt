@@ -1,0 +1,18 @@
+# Python 3.13 (the results were produced with Python 3.13.1 on a Mac CPU).
+# These are the exact versions used for the results. docbias.py records them with every run, and a grid refuses to
+# continue in an environment that differs from the one that made its pilot.
+torch==2.14.1
+transformers==5.20.1
+tokenizers==0.23.3
+huggingface_hub==2.2.0
+safetensors==0.8.0
+numpy==2.5.4
+pandas==3.0.6
+scikit-learn==1.9.1
+scipy==1.18.1
+psutil==7.2.2
+
+# Optional: to open the notebook, and to let analysis.py draw its figures (without matplotlib it writes the tables only).
+jupyterlab==4.6.4
+ipykernel==7.4.0
+matplotlib

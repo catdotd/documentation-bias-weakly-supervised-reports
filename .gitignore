@@ -1,0 +1,59 @@
+# Python environment, caches and editor settings
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+.idea/
+
+# macOS files
+.DS_Store
+__MACOSX/
+*.numbers
+
+# Result files. This repository holds the code only, and the steps in README.md recreate them.
+outputs/
+outputs_sensitivity/
+outputs_gradient_test/
+analysis_outputs/
+
+# Open-I reports and every file that contains report text.
+# The collection is licensed CC BY-NC-ND 4.0, so it is downloaded by each user and not redistributed here.
+ecgen-radiology/
+negbio_in/
+negbio_in_original/
+negbio_out/
+outputs/manual_review_*
+analysis_outputs/unmentioned_positives/cases.csv
+
+# NegBio states (made from the reports; regenerate them with the scripts in negbio_tools/)
+negbio_states_all.csv
+negbio_states*.csv
+
+# Logs (they contain local folder paths)
+*.log
+outputs/remaining_*.txt
+
+# Lock and temporary files written during runs
+.run.lock
+*.tmp
+outputs/crash_test_*.marker
+
+# Test, scratch and archive folders created on the author's machine
+outputs_test*/
+outputs_determinism_test/
+old_results_do_not_use/
+old_code_v*/
+sensitivity_files/
+
+# Older notebook versions, change notes and archives
+documentation_bias_project_v*.ipynb
+CHANGES_v*.md
+running_the_long_runs.md
+*.zip
+
+# NegBio debugging scripts used while fixing the configuration
+negbio_tools/diag*.py
+negbio_tools/rerank_test.py
+negbio_tools/negbio_to_csv.py
